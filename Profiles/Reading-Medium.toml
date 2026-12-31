@@ -1,0 +1,25 @@
+[desktop.appearanceLightChromeTheme]
+accent = "#339cff"
+contrast = 45
+ink = "#1a1c1f"
+opaqueWindows = false
+surface = "#ffffff"
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#00a240"
+diffRemoved = "#ba2623"
+skill = "#924ff7"
+[desktop.appearanceLightChromeTheme.fonts]
+content = "if(style(--codex-window-zoom: 2.2) and media((device-width: 1920px) and (device-height: 1080px) and (resolution: 2dppx)): \"PingFangSC-Medium\"; else: var(--font-sans))"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#339cff"
+contrast = 60
+ink = "#ffffff"
+opaqueWindows = false
+surface = "#181818"
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#40c977"
+diffRemoved = "#fa423e"
+skill = "#ad7bf9"
+[desktop.appearanceDarkChromeTheme.fonts]
+content = "if(style(--codex-window-zoom: 2.2) and media((device-width: 1920px) and (device-height: 1080px) and (resolution: 2dppx)): \"PingFangSC-Medium\"; else: var(--font-sans))"
