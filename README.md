@@ -21,7 +21,11 @@
     fi
   done
   temp="$(mktemp -d)"
-  trap 'rm -rf "$temp"' EXIT
+  clean_casttype_download() {
+    if [ -f "$temp/CastType.zip" ]; then unlink "$temp/CastType.zip"; fi
+    rmdir "$temp" 2>/dev/null || true
+  }
+  trap clean_casttype_download EXIT
   cd "$temp"
   curl -q -fLsS --proto '=https' --retry 2 -o CastType.zip 'https://github.com/Simon-AI-coding/CastType/releases/download/v1.2/CastType.zip'
   printf '%s  CastType.zip\n' '99c284955b425d8c8ba6b651dff96bc20336af8e6ee4cfeff497b53eff8fbf7f' | shasum -a 256 -c -
