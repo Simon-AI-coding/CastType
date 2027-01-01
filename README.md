@@ -2,7 +2,9 @@
 
 把 ChatGPT 桌面版放到电视上阅读。接入扩展显示器后，CastType 会先在 Mac 上调好字号，再把窗口移到电视并铺满可用区域。断开或暂停后，恢复投屏前的窗口位置、尺寸和缩放。
 
-**[下载 CastType v1.2（macOS）](https://github.com/Simon-AI-coding/CastType/releases/download/v1.2/CastType.zip)** · [校验文件](https://github.com/Simon-AI-coding/CastType/releases/download/v1.2/SHA256SUMS) · [可选的 4K 阅读配置](Profiles/Reading-Medium.toml)
+**[下载 CastType v1.2（macOS）](https://github.com/Simon-AI-coding/CastType/releases/download/v1.2/CastType.zip)** · [校验文件](https://github.com/Simon-AI-coding/CastType/releases/download/v1.2/SHA256SUMS) · [4K 阅读配置文件](Profiles/Reading-Medium.toml)
+
+**换一台 Mac 或交给 agent 安装**　请按 [4K 阅读配置复现指南](CONFIGURATION.md) 设置登录自启、自动识别映湾、220% 缩放和苹方中等，再验证断开恢复与重连。单独安装应用时默认缩放为 180%。
 
 需要 macOS 13 或更高版本。安装包含 Apple 芯片和 Intel 两种架构。Apple 芯片已实测，Intel 尚未实机验证。应用使用本地签名，未经过 Apple 公证。它是独立工具，与 OpenAI 无隶属关系。
 
